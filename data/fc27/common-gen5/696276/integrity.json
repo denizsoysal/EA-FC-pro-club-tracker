@@ -40,6 +40,10 @@
       "bytes": 1476,
       "sha256": "1bcc2f534201cef77cb5c28594f7cae25ceb19df3bcaafb040dca602c1d4b1f7"
     },
+    "club_stats/2089e6e729ded2c7a6e2140a2fadbc3d05eb4d38a15496ea314fc7a7cdd5f8f8.json": {
+      "bytes": 1549,
+      "sha256": "2089e6e729ded2c7a6e2140a2fadbc3d05eb4d38a15496ea314fc7a7cdd5f8f8"
+    },
     "club_stats/23be083bd6f3d5932dd1fdb2dd08d0f059edead53ff5525ec861d144f44c1565.json": {
       "bytes": 1544,
       "sha256": "23be083bd6f3d5932dd1fdb2dd08d0f059edead53ff5525ec861d144f44c1565"
@@ -344,6 +348,10 @@
       "bytes": 1476,
       "sha256": "d5cbe1e831fbcc3efeb079877d1a48e1713a7cea9b22c4cca221ed69963dea5b"
     },
+    "club_stats/d5f067123c6d070009aefe2da40140bd254533f27398a803aa326d97696dace4.json": {
+      "bytes": 1476,
+      "sha256": "d5f067123c6d070009aefe2da40140bd254533f27398a803aa326d97696dace4"
+    },
     "club_stats/d7460c6d5dbb5c1721a7750ac27a32a27960e58ce30bb933573ba9ffe749852e.json": {
       "bytes": 1471,
       "sha256": "d7460c6d5dbb5c1721a7750ac27a32a27960e58ce30bb933573ba9ffe749852e"
@@ -355,6 +363,10 @@
     "club_stats/d82e3e45649f29afd98c2c19a394897db9b46ae27959c61db8ceb7a4c7d42146.json": {
       "bytes": 1476,
       "sha256": "d82e3e45649f29afd98c2c19a394897db9b46ae27959c61db8ceb7a4c7d42146"
+    },
+    "club_stats/dd30509f8a23b2516a40dc636fc395af3ce47b30df981dc50b371066d3493ce4.json": {
+      "bytes": 1476,
+      "sha256": "dd30509f8a23b2516a40dc636fc395af3ce47b30df981dc50b371066d3493ce4"
     },
     "club_stats/e028230a522c7ea5f702fec040306d91b11e3da43bec407cadecf3ef5dec15f8.json": {
       "bytes": 1473,
@@ -698,7 +710,7 @@
     },
     "matches/228238764930226.json": {
       "bytes": 13168,
-      "sha256": "f0ce960d8ffb5dfee74f78ab3b04beb6629c3f02cb39fc4295f946b9772569b5"
+      "sha256": "a9394997989031cf5e2beccdf4f93da506a062d063d6ffd3f07bc2c525b77d5b"
     },
     "matches/228570236120256.json": {
       "bytes": 12910,
@@ -830,7 +842,15 @@
     },
     "matches/269164655780034.json": {
       "bytes": 11873,
-      "sha256": "186aa5eef90a94bde187eb9997143ee83f34290f04e21827ee27cf9b22333e51"
+      "sha256": "5b60648eb0678cb7d8f200ae33e520ebd2ae7dd8f1cefe7fa3d13162040a3287"
+    },
+    "matches/269180681980432.json": {
+      "bytes": 11162,
+      "sha256": "5ae0ece800346e42b0d279e2f6be7de040aee1abb7eac9a59bfe4900dfcef2cc"
+    },
+    "matches/269276629610351.json": {
+      "bytes": 13215,
+      "sha256": "3ea1ca5fae62361bf02c71272206947bc81e3fcd6878eec8d93809baad1a55a5"
     },
     "matches/32990842810194.json": {
       "bytes": 18931,
@@ -1076,6 +1096,10 @@
       "bytes": 1357,
       "sha256": "28491a40daea277da59f45e2ee175d078593aad6e44db88a70d249d5bdeed85d"
     },
+    "responses/clubStats/31ff299267fef9eb7726cea4e6c781e69e372a6a6efcb5d33fe2b7cde9ecf8aa.json": {
+      "bytes": 1353,
+      "sha256": "31ff299267fef9eb7726cea4e6c781e69e372a6a6efcb5d33fe2b7cde9ecf8aa"
+    },
     "responses/clubStats/321bd14f03927e255cd0cf9d3452b58b210774c346042e7197e54257b74cc6c9.json": {
       "bytes": 1357,
       "sha256": "321bd14f03927e255cd0cf9d3452b58b210774c346042e7197e54257b74cc6c9"
@@ -1099,6 +1123,10 @@
     "responses/clubStats/389ada59144c3e2818ee66deec0a18c96ebc01794a9ec6d54e7c176b758119ee.json": {
       "bytes": 1357,
       "sha256": "389ada59144c3e2818ee66deec0a18c96ebc01794a9ec6d54e7c176b758119ee"
+    },
+    "responses/clubStats/390c24091fb6884d28d4edbc93469d90917776efb7eec7b0bb39d4a0b94a1115.json": {
+      "bytes": 1357,
+      "sha256": "390c24091fb6884d28d4edbc93469d90917776efb7eec7b0bb39d4a0b94a1115"
     },
     "responses/clubStats/399b2a001af027c55543cc58266f188bc899906d4d58d8d110754049e5a2b63d.json": {
       "bytes": 1345,
@@ -1171,6 +1199,10 @@
     "responses/clubStats/57d02a65da75b5ac2735187a62d081ab06f1893b44290d942e46264fcce3819d.json": {
       "bytes": 1349,
       "sha256": "57d02a65da75b5ac2735187a62d081ab06f1893b44290d942e46264fcce3819d"
+    },
+    "responses/clubStats/58fe53db7f3c2ed3ce95435d3056d5f9423308837bf647c76f621b0e3c4d583f.json": {
+      "bytes": 1357,
+      "sha256": "58fe53db7f3c2ed3ce95435d3056d5f9423308837bf647c76f621b0e3c4d583f"
     },
     "responses/clubStats/594b9124e644238698a9223ec101b2b3cf476a37e51523daac7d36da8b85e6b2.json": {
       "bytes": 1365,
@@ -3823,6 +3855,10 @@
     "responses/leagueMatch/92c066e27a6bb749e12e40317217efae0cf21b00fe22f5ad8dfc7a80241681c7.json": {
       "bytes": 114473,
       "sha256": "92c066e27a6bb749e12e40317217efae0cf21b00fe22f5ad8dfc7a80241681c7"
+    },
+    "responses/leagueMatch/92f2f76ef2dedcbebe0763ea8536f632f2cd1769a0d83c0836ae8f2c7af5e304.json": {
+      "bytes": 101733,
+      "sha256": "92f2f76ef2dedcbebe0763ea8536f632f2cd1769a0d83c0836ae8f2c7af5e304"
     },
     "responses/leagueMatch/9309bc16e8271a3244d8a1f1df0fef37d749405d5605e5b48e8de978cdec919d.json": {
       "bytes": 115613,
@@ -6923,6 +6959,10 @@
     "responses/playoffMatch/b077ac58d2bffc33d2b735fec9cbc2f8b9ce99fac05f4da70dddbe9fded40e9d.json": {
       "bytes": 123005,
       "sha256": "b077ac58d2bffc33d2b735fec9cbc2f8b9ce99fac05f4da70dddbe9fded40e9d"
+    },
+    "responses/playoffMatch/b0ff4b5d94884bcf11e870650f5867eab2c686024492d95edbbddd230a5c2482.json": {
+      "bytes": 48349,
+      "sha256": "b0ff4b5d94884bcf11e870650f5867eab2c686024492d95edbbddd230a5c2482"
     },
     "responses/playoffMatch/b18f050a02772317fdc3540fbfb3a0f4c53b1d1842667adb1df5381ab6cf2fbb.json": {
       "bytes": 138957,
@@ -17260,6 +17300,10 @@
       "bytes": 13167,
       "sha256": "a67e3aada5c1a1cc26be1f74692bc145d3db9879f4acb62407cecfe305501c82"
     },
+    "revisions/228238764930226/a9394997989031cf5e2beccdf4f93da506a062d063d6ffd3f07bc2c525b77d5b.json": {
+      "bytes": 13168,
+      "sha256": "a9394997989031cf5e2beccdf4f93da506a062d063d6ffd3f07bc2c525b77d5b"
+    },
     "revisions/228238764930226/abfbfec64a8f8a13a2467077fbc8ff7e40961d990ee608c03e8348f2fc04c371.json": {
       "bytes": 13167,
       "sha256": "abfbfec64a8f8a13a2467077fbc8ff7e40961d990ee608c03e8348f2fc04c371"
@@ -21091,6 +21135,18 @@
     "revisions/269164655780034/186aa5eef90a94bde187eb9997143ee83f34290f04e21827ee27cf9b22333e51.json": {
       "bytes": 11873,
       "sha256": "186aa5eef90a94bde187eb9997143ee83f34290f04e21827ee27cf9b22333e51"
+    },
+    "revisions/269164655780034/5b60648eb0678cb7d8f200ae33e520ebd2ae7dd8f1cefe7fa3d13162040a3287.json": {
+      "bytes": 11873,
+      "sha256": "5b60648eb0678cb7d8f200ae33e520ebd2ae7dd8f1cefe7fa3d13162040a3287"
+    },
+    "revisions/269180681980432/5ae0ece800346e42b0d279e2f6be7de040aee1abb7eac9a59bfe4900dfcef2cc.json": {
+      "bytes": 11162,
+      "sha256": "5ae0ece800346e42b0d279e2f6be7de040aee1abb7eac9a59bfe4900dfcef2cc"
+    },
+    "revisions/269276629610351/3ea1ca5fae62361bf02c71272206947bc81e3fcd6878eec8d93809baad1a55a5.json": {
+      "bytes": 13215,
+      "sha256": "3ea1ca5fae62361bf02c71272206947bc81e3fcd6878eec8d93809baad1a55a5"
     },
     "revisions/32990842810194/33bad1a8a3b96e80a67f4d66825a17409dbf0091c61cb1ba1de942569b79f371.json": {
       "bytes": 18931,
@@ -26732,6 +26788,10 @@
       "bytes": 136263,
       "sha256": "d35e01253627293d952f7c21aad1ef6a5b93d932c81971862afdc2ddfa7457e5"
     },
+    "snapshots/leagueMatch/d36583b5f09f460d6b879441a81ff5e5a77a1054f91bae1d367661a8cae84799.json": {
+      "bytes": 117566,
+      "sha256": "d36583b5f09f460d6b879441a81ff5e5a77a1054f91bae1d367661a8cae84799"
+    },
     "snapshots/leagueMatch/d37354249220f99d878f1dfe50c5c1df62c2781f4048e60e4a85936465826394.json": {
       "bytes": 138614,
       "sha256": "d37354249220f99d878f1dfe50c5c1df62c2781f4048e60e4a85936465826394"
@@ -28407,6 +28467,10 @@
     "snapshots/playoffMatch/71509d47977d1cfbdfbabe8f85e3b738fdc7610a5ec49af536227d1de40fc511.json": {
       "bytes": 151520,
       "sha256": "71509d47977d1cfbdfbabe8f85e3b738fdc7610a5ec49af536227d1de40fc511"
+    },
+    "snapshots/playoffMatch/719839bd16a8c6834caabd208e2a9b57526bf383b0beb8af507cc23440a1660b.json": {
+      "bytes": 55548,
+      "sha256": "719839bd16a8c6834caabd208e2a9b57526bf383b0beb8af507cc23440a1660b"
     },
     "snapshots/playoffMatch/71ff7dcf496ff31fa916d4a5561383084ce6637e9e98a940b58848e38038b1b6.json": {
       "bytes": 160163,
